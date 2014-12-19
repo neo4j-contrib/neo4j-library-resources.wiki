@@ -78,16 +78,15 @@ Cloud deployment support?
 
 # What about other pages?
 
-* getting started tutorial
-* Blog
-* list of example applications
-* screencasts
-* links to presentations or articles
-* cloud deploymment
-
-* comprehensive docs / manual
-** authentication
-** migrations
+ * getting started tutorial
+ * Blog
+ * list of example applications
+ * screencasts
+ * links to presentations or articles
+ * cloud deploymment
+   * comprehensive docs / manual
+   * authentication
+   * migrations
 
 Realistic examples
 
