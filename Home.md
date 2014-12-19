@@ -80,7 +80,7 @@ Link to a sample application
  * Screencasts
  * Links to presentations or articles
  * Cloud deployment
-   * Comprehensive docs / manual
+ * Comprehensive docs / manual
    * Authentication
    * Migrations
 
