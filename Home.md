@@ -54,10 +54,6 @@ Minimum code snippet to connect, execute a query, and disconnect
 
 Link to a sample application
 
-## Documentation an
-
-Cloud deployment support?
-
 ## Project metadata
 
  * List of current contributors
@@ -78,15 +74,15 @@ Cloud deployment support?
 
 # What about other pages?
 
- * getting started tutorial
- * Blog
- * list of example applications
- * screencasts
- * links to presentations or articles
- * cloud deploymment
-   * comprehensive docs / manual
-   * authentication
-   * migrations
+ * A longer form getting started tutorial
+ * Blog to feature updates/changelogs and people using your library
+ * List of example applications
+ * Screencasts
+ * Links to presentations or articles
+ * Cloud deployment
+   * Comprehensive docs / manual
+   * Authentication
+   * Migrations
 
 Realistic examples
 
