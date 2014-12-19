@@ -8,7 +8,7 @@ Also you can provide a link to a longer explanation [here](http://neo4j.com/deve
 
 ## A graph example image
 
-You can find some example images that we like [here](https://github.com/cheerfulstoic/neo4j-library-resources/tree/master/images/graph_examples)
+You can find some example images that we like [here](https://github.com/neo4j-contrib/neo4j-library-resources/tree/master/images/graph_examples)
 
 If you have good examples to share, we'd love to use them!  They should be easy to understand relatively quickly, and of course, nice to look at!
 
