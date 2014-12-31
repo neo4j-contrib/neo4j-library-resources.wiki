@@ -13,7 +13,7 @@ You can find some example images that we like [here](https://github.com/neo4j-co
 If you have good examples to share, we'd love to use them!  They should be easy to understand relatively quickly, and of course, nice to look at!
 
 ## Links to resources
-   * Project's source code (github, etc...)
+   * Project links (source code, package, documentation, etc...)
    * [Developer Resources](http://neo4j.com/developer/get-started/)
    * [Online courses](http://neo4j.com/graphacademy/online-course/)
    * [Neo4j Manual](http://neo4j.com/docs/stable/)
