@@ -67,7 +67,11 @@ Minimum code snippets to:
 
 ## Resources
 
-Link to a sample application
+### Link to a sample application
+
+### Neo4j resources
+ * http://neo4j.com/developer/
+ * Your language's page: http://neo4j.com/developer/language-guides/
 
 ## Project metadata
 
