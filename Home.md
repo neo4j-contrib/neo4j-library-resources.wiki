@@ -1,8 +1,18 @@
 # What makes a good library website homepage?
 
+## Things to lead with
+
+ * Elevator pitch (one sentence)
+ * Code teaser (powerful but simple)
+ * 
+
 ## An intro to graph databases
 
+Two potential descriptions:
+
 "A graph database stores data in a graph, the most generic of data structures, capable of elegantly representing any kind of data in a highly accessible way."
+
+"Neo4j is a transactional, open-source graph database. A graph consists of labeled nodes connected by directed, typed relationships. Both can have arbitrary key-value properties. Graphs are explored by finding patterns starting at some initial set of nodes. A graph query language like Cypher helps expressing complex operations in a readable way. Neo4j makes it easy to store and query complex, connected domains and support use-cases that require non-obvious answers. Of course it also runs your typical graph algorithms."
 
 Also you can provide a link to a longer explanation [here](http://neo4j.com/developer/graph-database/)
 
@@ -89,4 +99,6 @@ Realistic examples
 
 # Resources for you (the documentation writer)
 
-http://blog.smartbear.com/careers/13-things-people-hate-about-your-open-source-docs/
+[How To Get Hundreds of Stars on Your Github Project](https://medium.com/@cwRichardKim/how-to-get-hundreds-of-stars-on-your-github-project-345b065e20a2)
+
+[13 Things People Hate about Your Open Source Docs](http://blog.smartbear.com/careers/13-things-people-hate-about-your-open-source-docs/)
