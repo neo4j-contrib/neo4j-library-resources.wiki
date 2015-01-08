@@ -59,7 +59,11 @@ Step-by-step guide to installing dependencies and then the library
 
 ### Usage
 
-Minimum code snippet to connect, execute a query, and disconnect
+Minimum code snippets to:
+ * Connect, execute a query (with parameters), and disconnect.
+ * Use transactions
+
+### How to test
 
 ## Resources
 
