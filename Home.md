@@ -4,7 +4,6 @@
 
  * Elevator pitch (one sentence)
  * Code teaser (powerful but simple)
- * 
 
 ## An intro to graph databases
 
